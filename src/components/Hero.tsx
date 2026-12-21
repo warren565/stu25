@@ -40,18 +40,16 @@ export function Hero() {
 
           <div className="mt-8 flex w-full max-w-md flex-col gap-3 sm:max-w-none sm:flex-row sm:justify-center md:justify-start">
             <a
-              href={site.calendly}
-              target="_blank"
-              rel="noreferrer"
+              href="tel:+13235593526"
               className="glow-amber inline-flex items-center justify-center rounded-full bg-amber px-6 py-3.5 text-center text-sm font-semibold text-obsidian transition hover:bg-cream"
             >
-              Book a Local Meetup / Call
+              Call {site.phoneDisplay}
             </a>
             <a
-              href={`tel:${site.phoneTel}`}
+              href="sms:+13235593526"
               className="inline-flex items-center justify-center rounded-full border border-cyan/40 bg-obsidian/50 px-6 py-3.5 text-center text-sm font-semibold text-cyan backdrop-blur-sm transition hover:border-cyan hover:bg-cyan/20"
             >
-              Call or Text {site.phoneDisplay}
+              Text {site.phoneDisplay}
             </a>
           </div>
 

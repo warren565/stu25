@@ -33,18 +33,16 @@ export function Header() {
 
         <div className="hidden items-center gap-3 md:flex">
           <a
-            href={`tel:${site.phoneTel}`}
-            className="font-mono text-[11px] uppercase tracking-[0.16em] text-cyan transition hover:text-cream"
+            href="sms:+13235593526"
+            className="rounded-full border border-cyan/40 px-4 py-2 text-sm font-semibold text-cyan transition hover:bg-cyan/10"
           >
-            {site.phoneDisplay}
+            Text Us
           </a>
           <a
-            href={site.calendly}
-            target="_blank"
-            rel="noreferrer"
+            href="tel:+13235593526"
             className="rounded-full bg-amber px-4 py-2 text-sm font-semibold text-obsidian transition hover:bg-cream"
           >
-            Book a meetup
+            Call {site.phoneDisplay}
           </a>
         </div>
 
@@ -82,13 +80,18 @@ export function Header() {
               </a>
             ))}
             <a
-              href={site.calendly}
-              target="_blank"
-              rel="noreferrer"
+              href="tel:+13235593526"
               className="rounded-xl bg-amber px-4 py-3 text-center text-sm font-semibold text-obsidian"
               onClick={() => setOpen(false)}
             >
-              Book a Local Meetup / Call
+              Call {site.phoneDisplay}
+            </a>
+            <a
+              href="sms:+13235593526"
+              className="rounded-xl border border-cyan/40 px-4 py-3 text-center text-sm font-semibold text-cyan"
+              onClick={() => setOpen(false)}
+            >
+              Text {site.phoneDisplay}
             </a>
           </div>
         </nav>

@@ -44,4 +44,4 @@ npm run preview
 
 - Phone: (323) 559-3526
 - Email: warren@stu25.com
-- Booking: https://calendly.com/stu25/member-portal
+- Text: (323) 559-3526

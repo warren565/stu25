@@ -5,7 +5,6 @@ export const site = {
   phoneDisplay: '(323) 559-3526',
   phoneTel: '+13235593526',
   email: 'warren@stu25.com',
-  calendly: 'https://calendly.com/stu25/member-portal',
   hours: '9 AM–9 PM Pacific',
   area: 'Las Vegas Valley',
   homeBase: 'Summerlin / Las Vegas',

@@ -17,22 +17,14 @@ export function Footer() {
           <a href={site.url} className="text-cream transition hover:text-amber">
             {site.domain}
           </a>
-          <a href={`tel:${site.phoneTel}`} className="text-cream transition hover:text-amber">
+          <a href="tel:+13235593526" className="text-cream transition hover:text-amber">
             {site.phoneDisplay}
           </a>
-          <a href={`sms:${site.phoneTel}`} className="text-muted transition hover:text-cyan">
+          <a href="sms:+13235593526" className="text-muted transition hover:text-cyan">
             Text {site.phoneDisplay}
           </a>
           <a href={`mailto:${site.email}`} className="text-cream transition hover:text-amber">
             {site.email}
-          </a>
-          <a
-            href={site.calendly}
-            target="_blank"
-            rel="noreferrer"
-            className="text-cyan transition hover:text-cream"
-          >
-            Book on Calendly
           </a>
         </div>
       </div>
