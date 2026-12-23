@@ -22,18 +22,18 @@ export function FinalCta() {
               <span className="block text-amber neon-amber">Then decide.</span>
             </h2>
             <p className="photo-copy mx-auto mt-4 max-w-2xl text-cream md:mx-0">
-              Call or text the team directly. We will look at the
-              current site or social presence and show you a working direction first.
+              Send the current website. A preview link comes back by end of day, with no cost
+              upfront. Meet in Las Vegas or on a call, then decide.
             </p>
             <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center md:justify-start">
               <a
-                href="tel:+13235593526"
+                href={`tel:${site.phoneTel}`}
                 className="glow-amber inline-flex w-full max-w-sm items-center justify-center rounded-full bg-amber px-6 py-3.5 text-sm font-semibold text-obsidian transition hover:bg-cream sm:w-auto"
               >
                 Call {site.phoneDisplay}
               </a>
               <a
-                href="sms:+13235593526"
+                href={`sms:${site.phoneTel}`}
                 className="inline-flex w-full max-w-sm items-center justify-center rounded-full border border-cyan/40 bg-obsidian/40 px-6 py-3.5 text-sm font-semibold text-cyan transition hover:bg-cyan/10 sm:w-auto"
               >
                 Text {site.phoneDisplay}

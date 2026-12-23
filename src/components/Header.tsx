@@ -14,7 +14,7 @@ export function Header() {
           <span className="flex flex-col leading-none">
             <span className="font-display text-2xl tracking-wide text-cream">Stu 25</span>
             <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-dim">
-              Las Vegas studio
+              Las Vegas web studio
             </span>
           </span>
         </a>
@@ -33,13 +33,13 @@ export function Header() {
 
         <div className="hidden items-center gap-3 md:flex">
           <a
-            href="sms:+13235593526"
+            href={`sms:${site.phoneTel}`}
             className="rounded-full border border-cyan/40 px-4 py-2 text-sm font-semibold text-cyan transition hover:bg-cyan/10"
           >
             Text Us
           </a>
           <a
-            href="tel:+13235593526"
+            href={`tel:${site.phoneTel}`}
             className="rounded-full bg-amber px-4 py-2 text-sm font-semibold text-obsidian transition hover:bg-cream"
           >
             Call {site.phoneDisplay}
@@ -80,14 +80,14 @@ export function Header() {
               </a>
             ))}
             <a
-              href="tel:+13235593526"
+              href={`tel:${site.phoneTel}`}
               className="rounded-xl bg-amber px-4 py-3 text-center text-sm font-semibold text-obsidian"
               onClick={() => setOpen(false)}
             >
               Call {site.phoneDisplay}
             </a>
             <a
-              href="sms:+13235593526"
+              href={`sms:${site.phoneTel}`}
               className="rounded-xl border border-cyan/40 px-4 py-3 text-center text-sm font-semibold text-cyan"
               onClick={() => setOpen(false)}
             >

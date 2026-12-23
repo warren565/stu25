@@ -9,15 +9,15 @@ export function Gallery() {
         <Reveal>
           <div className="mx-auto max-w-3xl text-center md:mx-0 md:text-left">
             <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">
-              Las Vegas energy
+              Local craft
             </p>
             <h2 className="mt-3 font-display text-5xl leading-[0.9] tracking-wide text-cream md:text-7xl">
-              Neon, streets,
-              <span className="block text-cyan neon-cyan">and real work.</span>
+              Screens, streets,
+              <span className="block text-cyan neon-cyan">and Las Vegas.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-muted md:mx-0">
-              Strip lights, Fremont neon, local storefronts, cameras, and creators. These
-              photos set the atmosphere. They are not Stu 25 clients or the Thompson family.
+              Website layouts, wireframes, Strip lights, and local storefronts. These photos
+              set the atmosphere. They are not Stu 25 clients or the Thompson family.
             </p>
           </div>
         </Reveal>

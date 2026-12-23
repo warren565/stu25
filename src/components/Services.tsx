@@ -1,115 +1,89 @@
-import { useState, type KeyboardEvent } from 'react'
 import { photos } from '../data/photos'
-import { services, type ServiceId } from '../data/site'
+import { webService } from '../data/site'
 import { Photo } from './Photo'
 import { Reveal } from './Reveal'
+import { SiteMockup } from './SiteMockup'
 
-const tabs: { id: ServiceId; label: string }[] = [
-  { id: 'web', label: 'Web Design' },
-  { id: 'social', label: 'Social Media' },
-]
-
-const servicePhotos = {
-  web: [photos.webReview, photos.studioCollab, photos.localOwners],
-  social: [photos.filmCrew, photos.creatorGimbal, photos.production],
-} as const
+const craftPhotos = [photos.designDesk, photos.wireframe, photos.laptopSite] as const
 
 export function Services() {
-  const [active, setActive] = useState<ServiceId>('web')
-  const service = services[active]
-  const shots = servicePhotos[active]
-
-  function onTabKeyDown(event: KeyboardEvent<HTMLDivElement>) {
-    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return
-    event.preventDefault()
-    setActive((current) => (current === 'web' ? 'social' : 'web'))
-  }
-
   return (
-    <section id="services" className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-      <Reveal>
-        <div className="mx-auto max-w-3xl text-center md:mx-0 md:max-w-none md:text-left">
-          <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">01 · Services</p>
-          <div className="mt-3 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-            <h2 className="font-display text-5xl leading-[0.9] tracking-wide text-cream md:text-7xl">
-              Two crafts.
-              <span className="block text-cyan neon-cyan">One local team.</span>
+    <section id="services" className="border-y border-white/10 bg-panel/30">
+      <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+        <Reveal>
+          <div className="mx-auto max-w-3xl text-center md:mx-0 md:max-w-none md:text-left">
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">02 · Web design</p>
+            <h2 className="mt-3 font-display text-5xl leading-[0.9] tracking-wide text-cream md:text-7xl">
+              Designed to load.
+              <span className="block text-cyan neon-cyan">Built to book.</span>
             </h2>
-            <p className="mx-auto max-w-md text-muted md:mx-0">
-              Toggle the work. Every deliverable below is what we actually do for Las Vegas
-              businesses — websites that convert, and social that keeps you visible.
+            <p className="mx-auto mt-4 max-w-2xl text-muted md:mx-0">
+              Crisp layouts, clear calls to action, and a site that works on the phone. Every
+              project starts with a preview you can open before you decide.
             </p>
           </div>
-        </div>
-      </Reveal>
+        </Reveal>
 
-      <Reveal className="mt-10">
-        <div
-          className="mx-auto grid max-w-xl grid-cols-2 rounded-2xl border border-white/10 bg-panel p-1.5 md:max-w-none"
-          role="tablist"
-          aria-label="Service showcase"
-          onKeyDown={onTabKeyDown}
-        >
-          {tabs.map((tab) => {
-            const selected = tab.id === active
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                role="tab"
-                id={`tab-${tab.id}`}
-                aria-selected={selected}
-                aria-controls={`panel-${tab.id}`}
-                tabIndex={selected ? 0 : -1}
-                className={`rounded-xl px-4 py-3 font-display text-2xl tracking-wide transition md:text-3xl ${
-                  selected
-                    ? 'bg-amber text-obsidian'
-                    : 'text-muted hover:bg-white/5 hover:text-cream'
-                }`}
-                onClick={() => setActive(tab.id)}
-              >
-                {tab.label}
-              </button>
-            )
-          })}
-        </div>
-      </Reveal>
+        <Reveal className="mt-10">
+          <div className="grid items-end gap-4 lg:grid-cols-[1.15fr_0.85fr]">
+            <SiteMockup variant="after" />
+            <div className="mx-auto w-full max-w-[250px]">
+              <SiteMockup variant="after" device="phone" />
+            </div>
+          </div>
+          <p className="mt-3 text-center font-mono text-[11px] uppercase tracking-[0.16em] text-dim md:text-left">
+            Illustrative desktop and mobile layout · not a client site
+          </p>
+        </Reveal>
 
-      <Reveal className="mt-6">
-        <div
-          role="tabpanel"
-          id={`panel-${service.id}`}
-          aria-labelledby={`tab-${service.id}`}
-          className="panel mx-auto overflow-hidden rounded-[1.6rem]"
-        >
-          <div className="grid gap-2 p-2 md:grid-cols-3">
-            {shots.map((photo) => (
+        <Reveal className="mt-8">
+          <div className="grid gap-4 md:grid-cols-2">
+            <div>
+              <p className="mb-3 text-center font-mono text-[11px] uppercase tracking-[0.18em] text-muted md:text-left">
+                Before · broken local site
+              </p>
+              <SiteMockup variant="before" />
+            </div>
+            <div>
+              <p className="mb-3 text-center font-mono text-[11px] uppercase tracking-[0.18em] text-cyan md:text-left">
+                After · rebuilt and ready
+              </p>
+              <SiteMockup variant="after" />
+            </div>
+          </div>
+        </Reveal>
+
+        <Reveal className="mt-8">
+          <div className="grid gap-3 md:grid-cols-3">
+            {craftPhotos.map((photo) => (
               <figure
                 key={photo.src}
-                className="relative h-44 overflow-hidden rounded-[1.2rem] md:h-64"
+                className="relative mx-auto h-44 w-full max-w-md overflow-hidden rounded-[1.2rem] border border-white/10 md:h-52 md:max-w-none"
               >
                 <Photo photo={photo} className="h-full w-full object-cover" />
                 <div className="photo-scrim absolute inset-0" />
               </figure>
             ))}
           </div>
+        </Reveal>
 
-          <div className="p-6 text-center md:p-8 md:text-left">
-            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-cyan">{service.kicker}</p>
+        <Reveal className="mt-8">
+          <div className="panel overflow-hidden rounded-[1.6rem] p-6 text-center md:p-8 md:text-left">
+            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-cyan">{webService.kicker}</p>
             <h3 className="mx-auto mt-3 max-w-3xl font-display text-4xl leading-[0.92] tracking-wide text-cream md:mx-0 md:text-5xl">
-              {service.title}
+              {webService.title}
             </h3>
             <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-muted md:mx-0 md:text-lg">
-              {service.summary}
+              {webService.summary}
             </p>
 
             <div className="mt-8 grid gap-6 text-left lg:grid-cols-[1.05fr_0.95fr]">
               <div>
                 <h4 className="text-center font-mono text-[11px] uppercase tracking-[0.18em] text-amber md:text-left">
-                  Concrete deliverables
+                  What the work includes
                 </h4>
                 <ul className="mt-4 space-y-3">
-                  {service.deliverables.map((item) => (
+                  {webService.deliverables.map((item) => (
                     <li key={item} className="flex gap-3 text-sm leading-relaxed text-cream md:text-base">
                       <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber" />
                       {item}
@@ -126,7 +100,7 @@ export function Services() {
                   <div>
                     <p className="font-display text-2xl tracking-wide text-muted">Before</p>
                     <ul className="mt-3 space-y-2 text-sm text-muted">
-                      {service.before.map((item) => (
+                      {webService.before.map((item) => (
                         <li key={item} className="border-l border-white/15 pl-3">
                           {item}
                         </li>
@@ -136,7 +110,7 @@ export function Services() {
                   <div>
                     <p className="font-display text-2xl tracking-wide text-cyan">After</p>
                     <ul className="mt-3 space-y-2 text-sm text-cream">
-                      {service.after.map((item) => (
+                      {webService.after.map((item) => (
                         <li key={item} className="border-l border-cyan/40 pl-3">
                           {item}
                         </li>
@@ -147,8 +121,8 @@ export function Services() {
               </div>
             </div>
           </div>
-        </div>
-      </Reveal>
+        </Reveal>
+      </div>
     </section>
   )
 }

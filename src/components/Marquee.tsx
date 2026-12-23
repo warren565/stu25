@@ -1,12 +1,12 @@
 const items = [
   'Web Design',
-  'Turnkey Fixes',
-  'Social Media',
-  'Vertical Video',
-  'In-Person Handoff',
-  'Las Vegas Valley',
-  'Live Preview First',
-  'Summerlin Local',
+  'Website Rebuilds',
+  'SSL Repairs',
+  '404 Fixes',
+  'Broken Links',
+  'Mobile Layouts',
+  'Preview by End of Day',
+  'Las Vegas Handoff',
 ]
 
 export function Marquee() {

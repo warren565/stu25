@@ -9,18 +9,18 @@ export function Footer() {
         <div>
           <p className="font-display text-4xl tracking-wide text-cream">Stu 25</p>
           <p className="mx-auto mt-2 max-w-md text-sm text-muted md:mx-0">
-            Las Vegas family-run creative and tech studio. Web design and social media for
-            local businesses across the Valley.
+            Las Vegas family-run web studio. Website design, rebuilds, and repairs for local
+            businesses across the Valley.
           </p>
         </div>
         <div className="grid gap-2 text-sm">
           <a href={site.url} className="text-cream transition hover:text-amber">
             {site.domain}
           </a>
-          <a href="tel:+13235593526" className="text-cream transition hover:text-amber">
+          <a href={`tel:${site.phoneTel}`} className="text-cream transition hover:text-amber">
             {site.phoneDisplay}
           </a>
-          <a href="sms:+13235593526" className="text-muted transition hover:text-cyan">
+          <a href={`sms:${site.phoneTel}`} className="text-muted transition hover:text-cyan">
             Text {site.phoneDisplay}
           </a>
           <a href={`mailto:${site.email}`} className="text-cream transition hover:text-amber">

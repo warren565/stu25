@@ -9,14 +9,15 @@ export function LocalPresence() {
       <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
         <Reveal>
           <div className="mx-auto max-w-xl text-center lg:mx-0 lg:text-left">
-            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">05 · Las Vegas</p>
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">06 · Las Vegas</p>
             <h2 className="mt-3 font-display text-5xl leading-[0.9] tracking-wide text-cream md:text-7xl">
               Summerlin base.
               <span className="block text-cyan neon-cyan">Valley wide.</span>
             </h2>
             <p className="mt-4 text-muted">
-              Stu 25 serves local businesses across the Las Vegas Valley. Hours are{' '}
-              {site.hours}. Meet in person, or start with a call or text.
+              Stu 25 designs and repairs websites for local businesses across the Las Vegas
+              Valley. Hours are {site.hours}. Meet in person for the handoff, or start with a
+              call or text.
             </p>
           </div>
         </Reveal>

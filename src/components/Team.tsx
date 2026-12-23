@@ -9,22 +9,21 @@ export function Team() {
       <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
         <Reveal>
           <div className="mx-auto max-w-3xl text-center md:mx-0 md:text-left">
-            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">04 · The team</p>
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">05 · The team</p>
             <h2 className="mt-3 font-display text-5xl leading-[0.9] tracking-wide text-cream md:text-7xl">
               The people
               <span className="block text-amber neon-amber">on the work.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-muted md:mx-0">
-              Warren, Kelly, and Michelle are the family team you meet. The studio photos
-              below show the kind of collaboration and local energy around the work — they
-              are not portraits of the team.
+              Warren, Kelly, and Michelle are the family team you meet. The photos below show
+              website work and local business energy. They are not portraits of the team.
             </p>
           </div>
         </Reveal>
 
         <Reveal className="mt-10">
           <div className="grid gap-3 md:grid-cols-3">
-            {[photos.studioCollab, photos.webReview, photos.storefront].map((photo) => (
+            {[photos.webReview, photos.designDesk, photos.wireframe].map((photo) => (
               <figure
                 key={photo.src}
                 className="relative mx-auto h-52 w-full max-w-md overflow-hidden rounded-[1.4rem] border border-white/10 md:max-w-none"

@@ -7,15 +7,15 @@ export function HowWeWork() {
       <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
         <Reveal>
           <div className="mx-auto max-w-3xl text-center md:mx-0 md:text-left">
-            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">02 · How we work</p>
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">03 · How we work</p>
             <h2 className="mt-3 font-display text-5xl leading-[0.9] tracking-wide text-cream md:text-7xl">
               Preview. Meet.
               <span className="block text-amber neon-amber">Launch.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-muted md:mx-0">
-              A simple three-step flow. We show working previews first, meet you in Las Vegas
-              or on a quick call, then launch and grow. Transparent, local, and built for
-              owners who want a partner they can reach.
+              Send the current website. A preview link comes back by end of day. Meet in Las
+              Vegas or on a quick call, with no cost upfront, then launch the fixed or rebuilt
+              site.
             </p>
           </div>
         </Reveal>

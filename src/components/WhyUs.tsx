@@ -7,7 +7,7 @@ const reasons = [
   },
   {
     title: 'High-tech speed and polish',
-    body: 'Modern sites, sharp video, and a process that moves. Local does not mean slow, dated, or hard to reach.',
+    body: 'Modern websites, fast repairs, and a process that moves. Local does not mean slow, dated, or hard to reach.',
   },
   {
     title: 'No bloated agency retainers',
@@ -24,14 +24,14 @@ export function WhyUs() {
     <section className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
         <Reveal>
           <div className="mx-auto max-w-3xl text-center md:mx-0 md:text-left">
-            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">03 · Why Stu 25</p>
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-amber">04 · Why Stu 25</p>
             <h2 className="mt-3 font-display text-5xl leading-[0.9] tracking-wide text-cream md:text-7xl">
               Family business.
               <span className="block text-cyan neon-cyan">High-tech edge.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-muted md:mx-0">
-              Real local Vegas people, paired with modern speed and polish. That is the whole
-              point of Stu 25.
+              Real local Vegas people, paired with websites that load, convert, and get handed
+              off in person. That is the whole point of Stu 25.
             </p>
           </div>
         </Reveal>
